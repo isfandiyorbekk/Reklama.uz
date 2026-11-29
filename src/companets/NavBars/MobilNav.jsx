@@ -94,12 +94,18 @@ function MobilNav() {
       <div className="md:hidden bg-white border-b border-gray-100 sticky top-0 z-40 shadow-sm">
         {/* Logo */}
         <div className="py-2.5 px-4 flex items-center justify-between">
-          <Link
-            to="/"
-            className="text-xl font-black tracking-tight text-red-600"
-          >
-            Reklama<span className="text-gray-900">.uz</span>
-          </Link>
+          <div className="flex items-center justify-between">
+            <Link
+              to="/"
+              className="text-xl font-black tracking-tight text-red-600"
+            >
+              <img
+                src="/logo.png"
+                alt="Reklama.uz logo"
+                className="h-16 w-auto object-contain"
+              />
+            </Link>
+          </div>
           {authStatus === null ? null : authStatus ? (
             <div className="relative" ref={profileRef}>
               <button

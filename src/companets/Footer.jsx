@@ -11,7 +11,7 @@ export default function Footer() {
             to="/"
             className="text-2xl font-black tracking-tight text-white inline-block"
           >
-            <span className="text-red-600">Reklama</span>
+            <span className="text-red-600">Fimmi</span>
             <span className="text-white">.uz</span>
           </Link>
           <p className="text-sm text-gray-400 leading-relaxed max-w-sm">
@@ -96,7 +96,7 @@ export default function Footer() {
       </div>
       <div className="pb-12 sm:pb-0 max-w-7xl mx-auto pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-6 text-xs text-gray-500 text-center">
         <p>
-          © {new Date().getFullYear()} Reklama.uz. Barcha huquqlar himoyalangan.
+          © {new Date().getFullYear()} Fimmi.uz. Barcha huquqlar himoyalangan.
         </p>
         <p className="flex items-center gap-1">
           <span>Yaratuvchi:</span>

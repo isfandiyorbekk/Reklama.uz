@@ -65,12 +65,18 @@ export default function Navbar() {
     <>
       <nav className="w-full bg-white border-b border-gray-200 hidden md:block sticky top-0 z-50 shadow-sm select-none">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between gap-4 lg:gap-6">
-          <Link
-            to="/"
-            className="text-2xl font-black tracking-tight text-red-600 hover:opacity-90 transition shrink-0"
-          >
-            Reklama<span className="text-gray-900">.uz</span>
-          </Link>
+          <div className=" flex items-center justify-between gap-4 lg:gap-1">
+            <Link
+              to="/"
+              className="text-2xl font-black tracking-tight text-red-600 hover:opacity-90 transition shrink-0"
+            >
+              <img
+                src="/logo.png"
+                alt="Fimmi.uz logo"
+                className="h-24 w-auto object-contain"
+              />
+            </Link>
+          </div>
 
           <Link
             to="/kategoriyalar"

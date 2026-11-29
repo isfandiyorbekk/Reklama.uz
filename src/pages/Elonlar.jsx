@@ -23,7 +23,7 @@ function Elonlar() {
             <p className="text-white/90 text-sm sm:text-base mt-3 leading-relaxed font-medium">
               O'zbekiston bo'ylab o'z biznesingizni, do'koningiz va turli
               xizmatlaringizni ommaga taniting. Barcha turdagi e'lonlarni{" "}
-              <span className="font-bold text-white">Reklama.uz</span> orqali
+              <span className="font-bold text-white">Fimmi.uz</span> orqali
               qulay va tezkor joylashtiring!
             </p>
 
@@ -51,7 +51,7 @@ function Elonlar() {
               </div>
               <div>
                 <h3 className="font-extrabold text-lg sm:text-xl text-white">
-                  Reklama<span className="text-red-500">.uz</span>
+                  Fimmi<span className="text-red-500">.uz</span>
                 </h3>
                 <p className="text-xs sm:text-sm text-white/80 font-medium">
                   Top e'lonlar va tezkor sotuv
@@ -78,8 +78,8 @@ function Elonlar() {
             </h3>
 
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-              Reklama.uz — yangi rivojlanayotgan platforma. Hozircha e'lonlar
-              soni kam bo'lishi mumkin, ammo biz siz bilan birga o'sib, yanada
+              Fimmi.uz — yangi rivojlanayotgan platforma. Hozircha e'lonlar soni
+              kam bo'lishi mumkin, ammo biz siz bilan birga o'sib, yanada
               yaxshilanamiz! Siz ham ilk foydalanuvchilarimizdan bo'ling va o'z
               e'loningizni joylashtirib, platformamiz rivojiga hissa qo'shing.
             </p>

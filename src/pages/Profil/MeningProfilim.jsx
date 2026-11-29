@@ -45,9 +45,9 @@ function MeningProfilim() {
     { label: "Familiya", value: user.lastName || "Kiritilmagan", icon: "🪪" },
     { label: "Telefon raqam", value: user.phone || "Kiritilmagan", icon: "📞" },
     {
-      label: "Reklama.uz Foydalanuvchisi",
+      label: "Fimmi.uz Foydalanuvchisi",
       value: "Bizni tanlaganingiz uchun rahmat!",
-      icon: "R",
+      icon: "F",
     },
   ];
 
@@ -163,7 +163,7 @@ function MeningProfilim() {
             {/* Pastki tugmalar */}
             <div className="mt-7 pt-5 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <p className="text-xs sm:text-sm text-gray-400">
-                Reklama.uz — e'lonlar platformasi.
+                Fimmi.uz — e'lonlar platformasi.
               </p>
 
               <div className="grid grid-cols-1 sm:flex gap-2.5">
@@ -189,8 +189,8 @@ function MeningProfilim() {
               Ma'lumot uchun
             </h4>
             <p className="text-xs sm:text-sm text-gray-500 mt-1 leading-5">
-              Reklama.uz — yangi rivojlanayotgan platforma. Hozircha e'lonlar
-              soni kam bo'lishi mumkin, ammo biz siz bilan birga o'sib, yanada
+              Fimmi.uz — yangi rivojlanayotgan platforma. Hozircha e'lonlar soni
+              kam bo'lishi mumkin, ammo biz siz bilan birga o'sib, yanada
               yaxshilanamiz! Siz ham ilk foydalanuvchilarimizdan bo'ling va o'z
               e'loningizni joylashtirib, platformamiz rivojiga hissa qo'shing.
             </p>

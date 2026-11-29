@@ -11,8 +11,10 @@ function BizHaqimizda() {
             Biz haqimizda
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            <strong className="text-red-600">Reklama.uz</strong> —
-            O‘zbekistondagi eng qulay, tezkor va zamonaviy e’lonlar hamda
+            <strong className="text-red-600">
+              Fimmi<span className="text-[#101828]">.uz</span>
+            </strong>{" "}
+            — O‘zbekistondagi eng qulay, tezkor va zamonaviy e’lonlar hamda
             xizmatlar platformasi.
           </p>
         </div>
@@ -27,7 +29,7 @@ function BizHaqimizda() {
         {/* Ustunliklar grid bloki */}
         <div className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Nima uchun aynan Reklama.uz?
+            Nima uchun aynan Fimmi.uz?
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="p-5 bg-white rounded-xl border border-gray-200 hover:border-red-600 transition-colors">

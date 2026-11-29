@@ -72,7 +72,7 @@ export default function Xizmatlar() {
           </span>
 
           <h1 className="text-3xl sm:text-4xl font-black text-[#101828] tracking-tight mb-4">
-            <span className="text-[#E7000B]">Reklama</span>
+            <span className="text-[#E7000B]">Fimmi</span>
             <span className="text-[#101828]">.uz</span> — e'lonlaringizni bepul
             qabul qilamiz
           </h1>
@@ -157,7 +157,7 @@ export default function Xizmatlar() {
             <p className="text-sm text-slate-500 leading-relaxed">
               Hech qanday to'lovlarsiz, tez va qulay tarzda{" "}
               <span className="font-semibold">
-                <span className="text-[#E7000B]">Reklama</span>
+                <span className="text-[#E7000B]">Fimmi</span>
                 <span className="text-[#101828]">.uz</span>
               </span>{" "}
               orqali mahsulotlaringizni xaridorlarga taqdim eting.

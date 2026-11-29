@@ -60,7 +60,7 @@ function Login() {
       <div className="w-full max-w-md space-y-8 rounded-2xl bg-white p-8 shadow-xl border border-gray-100">
         <div className="text-center">
           <h2 className="text-4xl font-extrabold tracking-tight">
-            <span className="text-red-600">Reklama</span>
+            <span className="text-red-600">Fimmi</span>
             <span className="text-slate-900">.uz</span>
           </h2>
 
