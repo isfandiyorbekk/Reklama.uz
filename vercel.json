@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://reklama-backend-ax7j.onrender.com/sitemap.xml"
+    }
+  ]
+}
