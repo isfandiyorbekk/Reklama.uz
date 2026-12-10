@@ -57,7 +57,7 @@ export default function Footer() {
             </li>
           </ul>
         </div>
-        <div className="flex flex-col items-center">
+        {/* <div className="flex flex-col items-center">
           <h4 className="text-white font-bold text-base mb-4 border-l-2 border-red-600 pb-1 px-3 inline-block">
             Yordam va xavfsizlik
           </h4>
@@ -92,7 +92,7 @@ export default function Footer() {
               </Link>
             </li>
           </ul>
-        </div>
+        </div> */}
       </div>
       <div className="pb-12 sm:pb-0 max-w-7xl mx-auto pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-6 text-xs text-gray-500 text-center">
         <p>
